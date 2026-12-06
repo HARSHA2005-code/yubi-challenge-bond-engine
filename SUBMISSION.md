@@ -1,8 +1,8 @@
 **Submission Header:** Problem 1 – High-Precision Bond Pricing Engine  
-**Candidate Name:** [Candidate Full Name]  
-**Institution & Roll Identifier:** [College Name | Roll Number]  
+**Candidate Name:** Harsha Vardhan Mutyala  
+**Institution & Roll Identifier:** Vellore Institute Of Technology | 23BAI0164  
 **GitHub Repository Link:** https://github.com/HARSHA2005-code/yubi-challenge-bond-engine  
-**Target Commit Hash:** [Exact 7-to-40 character Git Commit SHA]
+**Target Commit Hash:** d6f44bf06d69741dd03b1fa352cb64c023239eee
 
 ## 1. Problem Definition
 Institutional debt platforms require a deterministic pricing engine capable of valuing heterogeneous fixed-income securities across complex term-sheet conventions, calibrated yield curves, and primary-issuance demand elasticity without floating-point drift or environmental non-determinism.
