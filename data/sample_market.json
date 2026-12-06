@@ -1,0 +1,61 @@
+{
+  "valuation_date": "2026-12-06",
+  "quotes": [
+    {
+      "instrument_type": "DEPOSIT",
+      "maturity_years": "0.25",
+      "rate": "0.0640",
+      "frequency": 1,
+      "day_count": "ACT/365F"
+    },
+    {
+      "instrument_type": "DEPOSIT",
+      "maturity_years": "0.50",
+      "rate": "0.0655",
+      "frequency": 1,
+      "day_count": "ACT/365F"
+    },
+    {
+      "instrument_type": "PAR_BOND",
+      "maturity_years": "1.0",
+      "rate": "0.0672",
+      "frequency": 2,
+      "day_count": "ACT/ACT_ICMA"
+    },
+    {
+      "instrument_type": "PAR_BOND",
+      "maturity_years": "2.0",
+      "rate": "0.0690",
+      "frequency": 2,
+      "day_count": "ACT/ACT_ICMA"
+    },
+    {
+      "instrument_type": "PAR_BOND",
+      "maturity_years": "3.0",
+      "rate": "0.0705",
+      "frequency": 2,
+      "day_count": "ACT/ACT_ICMA"
+    },
+    {
+      "instrument_type": "PAR_BOND",
+      "maturity_years": "5.0",
+      "rate": "0.0720",
+      "frequency": 2,
+      "day_count": "ACT/ACT_ICMA"
+    },
+    {
+      "instrument_type": "PAR_BOND",
+      "maturity_years": "7.0",
+      "rate": "0.0732",
+      "frequency": 2,
+      "day_count": "ACT/ACT_ICMA"
+    },
+    {
+      "instrument_type": "PAR_BOND",
+      "maturity_years": "10.0",
+      "rate": "0.0742",
+      "frequency": 2,
+      "day_count": "ACT/ACT_ICMA"
+    }
+  ]
+}

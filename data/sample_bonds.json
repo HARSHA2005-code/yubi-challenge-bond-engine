@@ -1,0 +1,92 @@
+{
+  "settlement_date": "2026-12-08",
+  "bonds": [
+    {
+      "bond_id": "YUBI-NCD-2031",
+      "issue_date": "2026-06-15",
+      "maturity_date": "2031-06-15",
+      "face_value": "100",
+      "coupon_rate": "0.0825",
+      "frequency": 2,
+      "coupon_type": "FIXED",
+      "day_count": "ACT/ACT_ICMA",
+      "payment_bdc": "MODIFIED_FOLLOWING",
+      "calendar": "IN_MUMBAI",
+      "z_spread_bps": "95"
+    },
+    {
+      "bond_id": "INFRA-AMORT-2030",
+      "issue_date": "2025-03-31",
+      "maturity_date": "2030-03-31",
+      "face_value": "100",
+      "coupon_rate": "0.0860",
+      "frequency": 4,
+      "coupon_type": "FIXED",
+      "day_count": "30/360_US",
+      "payment_bdc": "MODIFIED_FOLLOWING",
+      "calendar": "IN_MUMBAI",
+      "end_of_month": true,
+      "amortization_type": "LINEAR",
+      "z_spread_bps": "135"
+    },
+    {
+      "bond_id": "CORP-STEPUP-2032",
+      "issue_date": "2025-01-15",
+      "maturity_date": "2032-01-15",
+      "face_value": "100",
+      "coupon_rate": "0.0740",
+      "frequency": 2,
+      "coupon_type": "STEP_UP",
+      "day_count": "ACT/365F",
+      "step_coupons": [
+        { "effective_date": "2027-01-15", "annual_rate": "0.0815" },
+        { "effective_date": "2029-01-15", "annual_rate": "0.0890" }
+      ],
+      "z_spread_bps": "110"
+    },
+    {
+      "bond_id": "MIBOR-FRN-2029",
+      "issue_date": "2025-09-01",
+      "maturity_date": "2029-09-01",
+      "face_value": "100",
+      "coupon_rate": "0.0780",
+      "frequency": 4,
+      "coupon_type": "FLOATING",
+      "day_count": "ACT/365F",
+      "floating_spec": {
+        "index_name": "MIBOR_3M",
+        "spread_bps": "140",
+        "cap_rate": "0.1050",
+        "floor_rate": "0.0600"
+      },
+      "z_spread_bps": "85"
+    },
+    {
+      "bond_id": "CALLABLE-TIER2-2034",
+      "issue_date": "2024-12-20",
+      "maturity_date": "2034-12-20",
+      "face_value": "100",
+      "coupon_rate": "0.0910",
+      "frequency": 2,
+      "coupon_type": "FIXED",
+      "day_count": "ACT/ACT_ISDA",
+      "stub": "SHORT_FIRST",
+      "options": [
+        { "exercise_date": "2029-12-20", "strike_price_pct": "100.0", "option_type": "CALL" },
+        { "exercise_date": "2031-12-20", "strike_price_pct": "100.0", "option_type": "CALL" }
+      ],
+      "z_spread_bps": "120"
+    },
+    {
+      "bond_id": "ZERO-STRIP-2031",
+      "issue_date": "2026-01-10",
+      "maturity_date": "2031-01-10",
+      "face_value": "100",
+      "coupon_rate": "0.0",
+      "frequency": 0,
+      "coupon_type": "ZERO",
+      "day_count": "ACT/365F",
+      "z_spread_bps": "65"
+    }
+  ]
+}
