@@ -1,7 +1,7 @@
 **Submission Header:** Problem 1 – High-Precision Bond Pricing Engine  
 **Candidate Name:** [Candidate Full Name]  
 **Institution & Roll Identifier:** [College Name | Roll Number]  
-**GitHub Repository Link:** [Public GitHub Repository URL]  
+**GitHub Repository Link:** https://github.com/HARSHA2005-code/yubi-challenge-bond-engine  
 **Target Commit Hash:** [Exact 7-to-40 character Git Commit SHA]
 
 ## 1. Problem Definition
